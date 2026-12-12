@@ -1,6 +1,6 @@
 ﻿========================================================================
   Cold Sweat Demo - Storage & QoL Overhaul (Local Patcher Edition)
-  《Cold Sweat Demo》仓储与便利性增强补丁（本地现场打补丁版）
+  《Cold Sweat Demo》仓储与便利性增强补丁
   Author / 作者: Guozhen (果真)
 ========================================================================
 
